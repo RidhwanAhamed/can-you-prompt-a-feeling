@@ -1,0 +1,5 @@
+judge,dimension,pearson r,spearman rho,CCC,RMSE (1 to 9),ceiling,share of ceiling
+main (CLAP embeddings),mood,0.64,0.624,0.596,1.039,0.824,0.776
+main (CLAP embeddings),energy,0.815,0.815,0.796,0.852,0.846,0.964
+"check (acoustic only, no CLAP)",mood,0.432,0.424,0.394,1.254,0.824,0.524
+"check (acoustic only, no CLAP)",energy,0.767,0.783,0.75,0.947,0.846,0.906

@@ -1,0 +1,100 @@
+{
+ "hallucination": {
+  "replies": 24,
+  "clean replies wrongly flagged": 0,
+  "planted false numbers": 500,
+  "caught": 479,
+  "catch rate": 0.958
+ },
+ "mismatch": {
+  "kept clips": 24,
+  "energy matches request": 17,
+  "mood matches request": 18,
+  "flagged as a mismatch": 11
+ },
+ "shrink": {
+  "valence": 0.6597123132552631,
+  "arousal": 0.8203698425594176
+ },
+ "rmse": {
+  "valence": 1.039,
+  "arousal": 0.852
+ },
+ "ceiling": {
+  "valence": 0.8243940633596271,
+  "arousal": 0.846160347632684
+ },
+ "clips": 480,
+ "routes": {
+  "native": 360,
+  "agent": 96,
+  "translated": 24
+ },
+ "clap": "laion/clap-htsat-unfused",
+ "guidance_numeric": {
+  "1.5": {
+   "valence": [
+    0.771,
+    0.918
+   ],
+   "arousal": [
+    1.66,
+    0.489
+   ]
+  },
+  "3.0": {
+   "valence": [
+    1.051,
+    0.66
+   ],
+   "arousal": [
+    1.386,
+    0.424
+   ]
+  },
+  "6.0": {
+   "valence": [
+    1.22,
+    0.656
+   ],
+   "arousal": [
+    1.161,
+    0.388
+   ]
+  },
+  "12.0": {
+   "valence": [
+    1.015,
+    0.472
+   ],
+   "arousal": [
+    0.628,
+    0.446
+   ]
+  }
+ },
+ "judge_precise": {
+  "main (CLAP embeddings)": {
+   "valence": [
+    0.64,
+    0.7764
+   ],
+   "arousal": [
+    0.8155,
+    0.9637
+   ]
+  },
+  "check (acoustic only, no CLAP)": {
+   "valence": [
+    0.4317,
+    0.5237
+   ],
+   "arousal": [
+    0.7666,
+    0.906
+   ]
+  }
+ },
+ "example_reply": "Here's your track. I tried 4 prompts and kept the closest match. The judge heard energy 4.4 of 9, more energetic than 58% of our 180 audit clips, and mood 5.3 of 9, more pleasant than 88%. Typical judge error is 0.9 for energy and 1.0 for mood, so trust the energy reading more than the mood one. Both readings point the way you asked (happy).",
+ "example_mismatch_reply": "Here's your track. I tried 4 prompts and kept the closest match. The judge heard energy 6.2 of 9, more energetic than 98% of our 180 audit clips, and mood 5.3 of 9, more pleasant than 88%. Typical judge error is 0.9 for energy and 1.0 for mood, so trust the energy reading more than the mood one. Honest note: you asked for something angry, and on mood this clip does not match."
+}

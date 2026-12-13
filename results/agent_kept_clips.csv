@@ -1,0 +1,25 @@
+lang,word,prompt,clap_match,arousal,valence
+ar,happy,"happy, cheerful music, moderate tempo, acoustic guitar and bright tambourine",0.6,4.38,5.26
+ar,excited,"exciting, energetic music, fast tempo, high-pitched synthesizer and upbeat rhythm section",0.55,6.9,5.52
+ar,energetic,"energetic, lively music, moderate tempo, upbeat drumming and high-pitched flute",0.4,6.41,5.68
+ar,angry,"aggressive, intense music, fast tempo, electric bass and distorted guitars",0.62,6.22,5.25
+ar,anxious,"melancholic, anxious music, fast tempo, harp and dark percussion",0.54,3.4,4.67
+ar,scared,"scary, spine-chilling music, fast tempo, sharp percussions and sudden silences",0.5,3.81,3.7
+ar,sad,"melancholic, somber music, slow tempo, harp and deep bassines",0.58,3.15,4.98
+ar,gloomy,"sorrowful, somber music, slow tempo, minor keys with muted guitars and cello",0.39,3.41,4.05
+ar,dull,"boring, repetitive music, mid-tempo, simple drum loops and repetitive bassline",0.42,4.65,3.5
+ar,relaxed,"relaxing, peaceful music, moderate tempo, gentle harp and soft vibes",0.66,2.95,5.57
+ar,calm,"calm, peaceful music, moderate tempo, gentle acoustic guitar and soft cello",0.52,3.32,4.75
+ar,tranquil,"peaceful, soothing music, gentle tempo, acoustic guitar and shaker",0.57,3.28,5.4
+hi,happy,"joyful, cheerful music, upbeat tempo, harp and acoustic guitar",0.57,4.36,5.85
+hi,excited,"inspired, uplifting music, moderate tempo, acoustic violin and harp",0.36,3.96,5.38
+hi,energetic,"energetic, vibrant music, fast tempo, jazz band and cymbals",0.46,4.82,5.17
+hi,angry,"angry, aggressive music, fast tempo, distorted guitars and heavy bass",0.34,6.66,3.71
+hi,anxious,"pensive, melancholic music, slow tempo, gentle harp and delicate strings",0.3,2.95,5.12
+hi,scared,"fearful, haunting music, fast tempo, distorted bass and electronic crashes",0.37,3.78,3.51
+hi,sad,"sad, melancholic music, moderate tempo, acoustic bass and gentle reed flute",0.52,3.68,4.35
+hi,gloomy,"melodic, ethereal music, gentle tempo, harp and shimmering flute",0.29,3.73,3.77
+hi,dull,"calming, serene music, gentle tempo, harp and flute",0.24,3.11,4.88
+hi,relaxed,"liberated, free music, upbeat tempo, cello and acoustic guitar",0.52,4.34,4.91
+hi,calm,"calm, serene music, gentle tempo, harp and flute",0.29,3.68,5.24
+hi,tranquil,"peaceful, soothing music, moderate tempo, acoustic guitar and gentle strings",0.57,3.47,5.02

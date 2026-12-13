@@ -1,0 +1,18 @@
+bet,claim,test,estimate [95% CI],status
+1,Energy follows the prompt better than mood,English: rho energy minus rho mood,"-0.13 [-0.42, +0.14]",UNCLEAR
+1,Energy follows the prompt better than mood,Arabic: rho energy minus rho mood,"+0.03 [-0.32, +0.40]",UNCLEAR
+1,Energy follows the prompt better than mood,Hindi: rho energy minus rho mood,"+0.18 [-0.19, +0.53]",UNCLEAR
+2,Energetic requests sound more pleasant (the flipped bet),English: energy request moves judged mood,"+0.14 [+0.04, +0.23]",HELD
+2,Energetic requests sound more pleasant (the flipped bet),Arabic: energy request moves judged mood,"+0.07 [-0.02, +0.16]",UNCLEAR
+2,Energetic requests sound more pleasant (the flipped bet),Hindi: energy request moves judged mood,"+0.06 [-0.06, +0.17]",UNCLEAR
+3,Native Arabic and Hindi prompts lose the ordering,energy: English rho minus Arabic+Hindi rho,"+0.28 [-0.01, +0.52]",UNCLEAR
+3,Native Arabic and Hindi prompts lose the ordering,mood: English rho minus Arabic+Hindi rho,"+0.52 [+0.22, +0.76]",HELD
+3,The agent restores most of it,energy: agent kept clip rho minus native rho,"+0.29 [-0.17, +0.70]",UNCLEAR
+3,The agent restores most of it,mood: agent kept clip rho minus native rho,"+0.69 [+0.36, +0.94]",HELD
+3,Agent vs plain translation,energy: agent kept clip rho minus translated rho,"-0.21 [-0.63, +0.22]",REPORTED
+3,Agent vs plain translation,mood: agent kept clip rho minus translated rho,"+0.25 [-0.18, +0.70]",REPORTED
+4,Stronger guidance reduces the drift to neutral,energy: distance from neutral at guidance 12 minus 1.5,"-1.03 [-1.25, -0.79]",FLIPPED
+4,Stronger guidance reduces the drift to neutral,mood: distance from neutral at guidance 12 minus 1.5,"+0.24 [+0.03, +0.45]",HELD
+4,and also the variety between seeds,energy: seed spread at guidance 12 minus 1.5,"-0.04 [-0.21, +0.14]",UNCLEAR
+4,and also the variety between seeds,mood: seed spread at guidance 12 minus 1.5,"-0.45 [-0.56, -0.15]",HELD
+5,A judge trained on human-made audio loses accuracy on AI-made audio,needs a DEAM-trained judge,,NOT RUN (judge trained on AI-made audio instead)

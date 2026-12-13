@@ -1,0 +1,13 @@
+judge,held-out model,n,energy r,mood r
+main (CLAP embeddings),AudioLDM2,164,0.603,0.676
+main (CLAP embeddings),MusicGen,165,0.681,0.528
+main (CLAP embeddings),Mustango,165,0.795,0.736
+main (CLAP embeddings),StableAudio,167,0.779,0.512
+main (CLAP embeddings),Suno,164,0.894,0.401
+main (CLAP embeddings),Udio,166,0.907,0.468
+"check (acoustic only, no CLAP)",AudioLDM2,164,0.629,0.558
+"check (acoustic only, no CLAP)",MusicGen,165,0.623,0.475
+"check (acoustic only, no CLAP)",Mustango,165,0.752,0.501
+"check (acoustic only, no CLAP)",StableAudio,167,0.792,0.406
+"check (acoustic only, no CLAP)",Suno,164,0.848,0.277
+"check (acoustic only, no CLAP)",Udio,166,0.871,0.383
