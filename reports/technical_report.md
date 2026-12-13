@@ -211,8 +211,10 @@ To try only the app, open `demo_quickstart.ipynb` from the repository in Colab, 
 | Table | Runs that produced it | Agreement |
 | --- | --- | --- |
 | Judge accuracy, overall and per generator | 8, 10 and 13 Dec | Identical to every printed digit |
-| Language and guidance, intervals included | 8 and 10 Dec | Identical to every printed digit |
-| Routes, five bets, reply checker | 8 Dec | One run |
+| Language and guidance, intervals included | 8, 10 and 13 Dec | Identical to every printed digit |
+| Routes, five bets, reply checker | 8 and 13 Dec | Identical to every printed digit |
+
+The 13 Dec run was a full run from an empty Colab disk: 480 clips in about 60 minutes on a T4. Matching reruns show the pipeline is reproducible. They are not extra samples, because the seeds are fixed: the route results still rest on 24 requests per route.
 
 ### Code and data
 
@@ -220,10 +222,10 @@ Repository: [github.com/RidhwanAhamed/can-you-prompt-a-feeling](https://github.c
 
 | In the repository | Not in the repository |
 | --- | --- |
-| The notebook with the outputs of the 8 Dec run | Generated audio |
-| Per-clip scores for the 360 audit and sweep clips | Model weights |
+| The notebook with the outputs of the full 13 Dec run | Generated audio |
+| Per-clip scores for all 480 clips, and the agent's 24 replies | Model weights |
 | Every result table as CSV, and the 24 kept prompts with their readings | The AImoclips clips, which the notebook downloads |
-| The four figures, both reports, the quick-start notebook with its cache, and the record of the live test | Per-clip scores for the 120 route clips, which were not saved before the 8 Dec session ended |
+| The four figures, both reports, the quick-start notebook with its cache, and the record of the live test | Outputs of the 8 and 10 Dec runs, which matched this one |
 
 ## Limitations and next steps
 
