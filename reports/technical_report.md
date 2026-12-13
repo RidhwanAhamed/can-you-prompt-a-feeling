@@ -164,7 +164,7 @@ Mood follows the request better as guidance rises, and samples of one prompt bec
 
 | Piece | Where | In | Out |
 | --- | --- | --- | --- |
-| Agent app | Notebook step 12. A Gradio app with a public link while the Colab session is open | A request typed in Arabic, Hindi or English | The kept clip, the reply, the four prompts with their CLAP match, and the raw output |
+| Agent app | Step 12 of the full notebook, or the quick-start notebook alone. A Gradio app with a public link while the Colab session is open | A request typed in Arabic, Hindi or English | The kept clip, the reply, the four prompts with their CLAP match, and the raw output |
 | Audit kit | Notebook step 11, `audit_folder(path)` | Any folder of `.wav` clips | Mood and energy from both judges, one row per clip, as a table and a CSV |
 | Reply checker | Notebook step 8 | A reply and the judge's output for that clip | Every number in the reply that the judge did not produce |
 
@@ -185,7 +185,18 @@ Mood follows the request better as guidance rises, and samples of one prompt bec
 
 ### Status of the app
 
-Every component the app calls ran on real weights in the experiments above: the translator, the prompt writer, the generator, the CLAP selection, both judges, the reply template and the checker. The assembled app was tested end to end with stand-in models. Its first full run on real weights had not been completed when this section was written on 13 Dec. The repository README carries the current status.
+The app ran end to end on real weights on 13 Dec 2026, on a free Colab T4, started from the quick-start notebook. That notebook loads cached features and scores from the repository, refits the judge with the same code and prints the same accuracy (energy r 0.815, mood r 0.640). The app was up about 6 minutes after Run all.
+
+Four requests were typed into the public link. Each returned a clip, the four prompts and a checked reply. The full record is `results/live_demo_13dec.json`.
+
+| Request | Read as | Kept prompt | Judge: energy, mood | Reply ends with | Seconds |
+| --- | --- | --- | --- | --- | --- |
+| Arabic, calm and relaxing music | calm | peaceful, soothing music, slow tempo, acoustic guitar and soft vocals | 2.8, 4.6 | Both readings match | 25.9 |
+| Hindi, tense and scary music | angry | intense, anxious music, fast tempo, harp and distorted guitar chords | 4.3, 3.9 | Both readings match | 20.3 |
+| Arabic, angry music | angry | angry, aggressive music, fast tempo, distorted guitar and heavy bass | 7.0, 5.1 | Mood does not match | 20.3 |
+| Arabic, exciting music for exercise | anxious | energetic, upbeat music, moderate tempo, electric guitar and high-pitched percussion | 5.2, 5.4 | Mood does not match | 20.0 |
+
+The third reply is the app working as designed: the clip was energetic, the judge read it as pleasant, and the reply said the mood missed. The fourth reply is a fault. The app matched the workout request to the test feeling “anxious”, so its note said the mood missed when the clip was what the user asked for. The readings were right and the note was wrong. The cause is the step that matches a free-text request to the nearest of the 12 test feelings with CLAP text embeddings. The experiments never use that step, because every experimental request is one of the 12 words.
 
 ### Reproducing the results
 
@@ -194,6 +205,8 @@ Every component the app calls ran on real weights in the experiments above: the 
 3. If the Google Drive prompt in step 0 is allowed, clips and features are cached and a rerun resumes where it stopped.
 
 Every clip's seed is derived from the name of its condition, so the same clips are generated each time.
+
+To try only the app, open `demo_quickstart.ipynb` from the repository in Colab, choose a T4 GPU and run all. It skips the experiments and takes about 6 minutes.
 
 | Table | Runs that produced it | Agreement |
 | --- | --- | --- |
@@ -210,7 +223,7 @@ Repository: [github.com/RidhwanAhamed/can-you-prompt-a-feeling](https://github.c
 | The notebook with the outputs of the 8 Dec run | Generated audio |
 | Per-clip scores for the 360 audit and sweep clips | Model weights |
 | Every result table as CSV, and the 24 kept prompts with their readings | The AImoclips clips, which the notebook downloads |
-| The four figures and both reports | Per-clip scores for the 120 route clips, which were not saved before the 8 Dec session ended |
+| The four figures, both reports, the quick-start notebook with its cache, and the record of the live test | Per-clip scores for the 120 route clips, which were not saved before the 8 Dec session ended |
 
 ## Limitations and next steps
 
@@ -225,6 +238,7 @@ The headline holds on two judges and one generator. These limits say how far it 
 | Ridge regression compresses readings toward the middle | Drift can be compared between settings but not against the intended value | Calibrate the judge's spread against listener ratings |
 | Guidance 12 may be outside the judge's experience | The energy drop at guidance 12 may be partly a judge artefact | A listening check at guidance 12 |
 | Wording not checked by a native speaker | Does not affect prompts as written. May affect the two English routes | Native-speaker review of the 24 words |
+| The app matches a free-text request to the nearest of 12 test feelings | The last sentence of a reply can be wrong for requests that are not plainly one feeling. In the live test, 1 of 4 was. The judge's readings are unaffected, and so is every experiment | Show the matched feeling and let the user correct it, or have the prompt writer name the feeling |
 
 ## Models and data used
 

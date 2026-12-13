@@ -106,6 +106,10 @@ A real reply from the run, for an Arabic request for angry music:
 
 The agent does not regenerate until the reading looks good. A tool that hides 11 misses in 24 would look better and serve users worse.
 
+**A wrong note in the live test.** On 13 Dec we typed four requests into the running app. Two replies carried a mismatch note. One was right: an Arabic request for angry music produced an energetic clip that the judge read as pleasant. One was wrong: the app matched an Arabic request for workout music to the test feeling “anxious”, so the note said the mood missed when the clip was what the user asked for. The judge's readings were correct in both.
+
+The cause is one step that only the app uses. It matches a free-text request to the nearest of our 12 test feelings with CLAP text embeddings, and that match is crude. The experiments do not use it, because every experimental request is one of the 12 words. So the honesty guarantee is narrower than the summary line above suggests: the numbers in a reply are always the judge's, but the sentence about whether they match the request is only as good as that match. The reply names the feeling it matched, so a user can see the error. The fix is to show the match and let the user correct it.
+
 ## Privacy, licences and permitted use
 
 **Privacy.** The project collects no personal data. The demo takes a typed music request and stores nothing about the person who typed it. The listener ratings come from AImoclips, which publishes them without names. No model was trained or fine-tuned on user data, so there is nothing to unlearn. Deleting the generated clips removes everything the project produced.
