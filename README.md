@@ -49,7 +49,7 @@ Generated audio is not in the repository. Every clip is regenerated from a fixed
 
 The judge is trained and tested on [AImoclips](https://github.com/HunRotation/AImoclips) (991 rated clips from 6 music generators), leaving one generator out each time. The judge never chooses a clip, so it never grades its own choice. The agent's reply is a template filled only with numbers the judge produced, and a checker rejects any other number.
 
-## Try the app in 8 minutes
+## Try the app in 6 minutes
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RidhwanAhamed/can-you-prompt-a-feeling/blob/main/demo_quickstart.ipynb)
 
@@ -94,7 +94,7 @@ Any folder of `.wav` files in, mood and energy from both judges out.
 | Routes, five bets, reply checker | 8 Dec | One run |
 | Tokenizer check (notebook step 13) | 10 Dec | `T5Tokenizer`, vocabulary 32,100. Every Arabic and Hindi prompt gives ids `[3, 2, 3, 2, 1]`. `happy music` gives `[1095, 723, 1]` |
 
-The Gradio app in step 12 calls components that all ran on real weights in the experiments. The assembled app has been tested end to end with stand-in models only. A full run on real weights is still to be recorded here.
+The app ran end to end on real weights on 13 Dec 2026, on a free Colab T4, from `demo_quickstart.ipynb`. It was up about 6 minutes after Run all. Four requests typed into the public link each returned a clip, the four prompts and a checked reply in 20 to 26 seconds. The record is `results/live_demo_13dec.json`.
 
 ## Limits
 
@@ -103,6 +103,7 @@ The Gradio app in step 12 calls components that all ran on real weights in the e
 - The agent's clip selector and the main judge both use CLAP. The check judge does not confirm a gain from selection.
 - The judge is trained on AI-made music only, and its readings are compressed toward the middle of the scale.
 - The Arabic and Hindi wording has not been reviewed by a native speaker.
+- The app matches a free-text request to the nearest of 12 test feelings to decide the last sentence of its reply. That match is crude. In the live test it read an Arabic workout request as "anxious", and the note in that reply was wrong. The judge's readings are unaffected, and so is every experiment.
 
 ## Licences
 
