@@ -15,6 +15,7 @@ Model licences are as stated on each Hugging Face model card. The AImoclips lice
 ## What is and is not in this repository
 
 - Included: the notebook, the prompts, per-clip scores, result tables and figures.
+- Included from AImoclips, under CC BY 4.0: its two small metadata tables, and CLAP and acoustic features computed from its clips (`cache/`). No AImoclips audio.
 - Not included: generated audio, model weights and the AImoclips clips. The notebook downloads the models and AImoclips when it runs and regenerates every clip from fixed seeds.
 
 No licence is granted here for the project's own code beyond viewing it for assessment. Ask the authors before reusing it.

@@ -31,6 +31,8 @@ Full tables with 95% intervals are in `results/` and in the two reports.
 | `results/` | Result tables as CSV, per-clip scores, the 24 prompts the agent kept, and `results.json`. See `results/README.md` |
 | `figures/` | The four charts: judge accuracy, language, routes, guidance |
 | `reports/` | Technical report and Responsible-AI evaluation report, as Markdown and PDF |
+| `demo_quickstart.ipynb` | The app only, ready in about 8 minutes |
+| `cache/` | Cached AImoclips features and metadata that the quick start loads. No audio |
 | `LICENSES.md` | Licences of every model and dataset used |
 
 Generated audio is not in the repository. Every clip is regenerated from a fixed seed when the notebook runs.
@@ -47,7 +49,13 @@ Generated audio is not in the repository. Every clip is regenerated from a fixed
 
 The judge is trained and tested on [AImoclips](https://github.com/HunRotation/AImoclips) (991 rated clips from 6 music generators), leaving one generator out each time. The judge never chooses a clip, so it never grades its own choice. The agent's reply is a template filled only with numbers the judge produced, and a checker rejects any other number.
 
-## Run it
+## Try the app in 8 minutes
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RidhwanAhamed/can-you-prompt-a-feeling/blob/main/demo_quickstart.ipynb)
+
+`demo_quickstart.ipynb` starts only the app. It loads cached features and scores from this repository, fits the same judge with the same code, and prints a public link. Choose a T4 GPU, then Run all.
+
+## Run the full build
 
 1. Open `prompt_a_feeling_endsem.ipynb` in Google Colab.
 2. Runtime, Change runtime type, **T4 GPU**.
