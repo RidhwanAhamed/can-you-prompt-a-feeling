@@ -27,7 +27,7 @@ Full tables with 95% intervals are in `results/` and in the two reports.
 
 | Path | What it is |
 |---|---|
-| `prompt_a_feeling_endsem.ipynb` | The whole build in one Colab notebook, saved with the outputs of the 8 Dec 2026 run |
+| `prompt_a_feeling_endsem.ipynb` | The whole build in one Colab notebook, saved with the outputs of the full run on 13 Dec 2026 |
 | `results/` | Result tables as CSV, per-clip scores, the 24 prompts the agent kept, and `results.json`. See `results/README.md` |
 | `figures/` | The four charts: judge accuracy, language, routes, guidance |
 | `reports/` | Technical report and Responsible-AI evaluation report, as Markdown and PDF |
@@ -90,9 +90,11 @@ Any folder of `.wav` files in, mood and energy from both judges out.
 | Result | Runs behind it | Agreement |
 |---|---|---|
 | Judge accuracy, overall and per generator | 8, 10 and 13 Dec 2026 | Identical to every printed digit |
-| Language and guidance tables, intervals included | 8 and 10 Dec | Identical to every printed digit |
-| Routes, five bets, reply checker | 8 Dec | One run |
-| Tokenizer check (notebook step 13) | 10 Dec | `T5Tokenizer`, vocabulary 32,100. Every Arabic and Hindi prompt gives ids `[3, 2, 3, 2, 1]`. `happy music` gives `[1095, 723, 1]` |
+| Language and guidance tables, intervals included | 8, 10 and 13 Dec | Identical to every printed digit |
+| Routes, five bets, reply checker | 8 and 13 Dec | Identical to every printed digit |
+| Tokenizer check (notebook step 13) | 10 and 13 Dec | `T5Tokenizer`, vocabulary 32,100. Every Arabic and Hindi prompt gives ids `[3, 2, 3, 2, 1]`. `happy music` gives `[1095, 723, 1]` |
+
+The 13 Dec run was a full run from an empty Colab disk, 480 clips, about 60 minutes on a T4. The notebook fixes its seeds, so matching reruns show the pipeline is reproducible. They are not extra samples: the route results still rest on 24 requests per route.
 
 The app ran end to end on real weights on 13 Dec 2026, on a free Colab T4, from `demo_quickstart.ipynb`. It was up about 6 minutes after Run all. Four requests typed into the public link each returned a clip, the four prompts and a checked reply in 20 to 26 seconds. The record is `results/live_demo_13dec.json`.
 
