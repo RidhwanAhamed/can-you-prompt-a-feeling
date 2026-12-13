@@ -16,6 +16,7 @@ All numbers are from MusicGen small on a free Colab T4. Energy is arousal and mo
 | `translations.csv` | What the translator made of each of the 24 Arabic and Hindi requests | 8 Dec |
 | `checks.json` | Number checker, mismatch counts, judge error, ceilings, clip counts | 8 Dec |
 | `results.json` | The notebook's own results file, the source for the charts | 8 Dec |
+| `live_demo_13dec.json` | Four requests typed into the running app: the prompts it wrote, the CLAP matches, both judges' readings, the reply and the seconds it took | 13 Dec |
 | `scores.csv` | One row per clip for the 360 audit and guidance-sweep clips: prompt, intended values, and readings from both judges | 10 Dec |
 
 Not here: per-clip scores for the 120 route clips. They were not saved before the 8 Dec Colab session ended. The notebook regenerates them from fixed seeds.
