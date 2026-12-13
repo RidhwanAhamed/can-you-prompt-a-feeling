@@ -1,0 +1,7 @@
+# Colab already provides torch, numpy, pandas, scipy, scikit-learn and matplotlib.
+transformers
+sentencepiece
+accelerate
+librosa
+soundfile
+gradio
